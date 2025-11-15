@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of ThermoQuest Service Order",
+  "description": "A 4-step application for ThermoQuest technicians to create and manage service orders, including service details, tests, photos, and customer signatures.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
